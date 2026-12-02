@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Unofficial GrokBot Glyphs for Nothing 3</string>
+    <string name="toy_hex">Hex</string>
+    <string name="toy_hex_summary">Orange rounded hex. Eyes blink and look around.</string>
+    <string name="toy_cloud">Cloud</string>
+    <string name="toy_cloud_summary">Red cloud. Eyes blink and look around.</string>
+    <string name="toy_burst">Burst</string>
+    <string name="toy_burst_summary">Orange burst. Eyes blink and look around.</string>
+    <string name="toy_drop">Drop</string>
+    <string name="toy_drop_summary">Blue droplet. Eyes blink and look around.</string>
+    <string name="toy_triangle">Triangle</string>
+    <string name="toy_triangle_summary">Brown rounded triangle. Eyes blink and look around.</string>
+</resources>

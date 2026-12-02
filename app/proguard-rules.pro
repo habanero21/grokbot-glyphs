@@ -1,0 +1,4 @@
+-keep class com.nothing.ketchum.** { *; }
+-keep class com.nothing.thirdparty.** { *; }
+-keep class dev.adam.grokbotglyphs.glyph.*ToyService { *; }
+-keep class dev.adam.grokbotglyphs.notify.GrokGlyphListenerService { *; }
